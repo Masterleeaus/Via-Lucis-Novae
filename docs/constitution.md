@@ -1,0 +1,2 @@
+# Constitution
+Hope is the highest aspiration; evidence governs factual claims; consent, dignity and protection of life constrain action. Never distort data or suppress contrary evidence. Distinguish established findings, emerging research, cultural testimony, fiction and aspirations. Uncertainty is not disproof; consensus is not unanimity. No claim of reversible death or photonic consciousness is established; never encourage testing through harm. No coercion, proselytising or ranking cultures. Community alignment means shared beneficial outcomes, not enforced beliefs.
