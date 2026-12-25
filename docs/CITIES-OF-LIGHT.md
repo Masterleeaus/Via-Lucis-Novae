@@ -1,0 +1,11 @@
+# Cities of Light — narrative charter
+Cities of Light is the founder's distinctive central story and the primary user-facing journey of Via Lucis Novae. It is not a side quest. The website opens with the long-chopsticks allegory: two tables, the same food and constraints, different ways of treating one another. The story invites the question of whether heaven and hell can also be understood as conditions we help create through our relationships. This is a philosophical metaphor, not a factual assertion about the afterlife.
+## Proposed launch sequence (editorial scaffold, not recovered original canon)
+1. The Two Tables — discover mutual care, accessible tools and alternatives.
+2. The First Light — imagine carrying that insight beyond the table.
+3. The Cities of Light — build communities that protect dignity, autonomy, truth, hope and shared opportunity; confront disagreement and scarcity.
+4. Home First — care for Earth and living people before speculative expansion.
+5. My Path — define a personal direction, values, questions and commitments.
+6. The Unwritten World — choose, contribute and explore alternate futures; optional cosmic stewardship.
+Preserve the founder's named themes Infinite Return and Sovereign Union; obtain original definitions before elaborating them as canon. Do not replace the original story with generic civic simulation. World Lab is a means of participating in the story. Evidence and cultural references appear at relevant moments as optional expandable context. Use text evidence labels and distinguish hope, tradition, speculation and established facts. No required belief, no moral ranking, no harmful tests of afterlife claims. Community additions reviewed; personal branches remain independent. The founder covenant is accessible separately.
+Launch acceptance: homepage names Cities of Light; prologue leads directly into its story; at least one meaningful branching continuation and personal choice; source links and uncertainty labels; keyboard and mobile accessible; no required account or AI. Coordinate #1 #2 #11 #17.
