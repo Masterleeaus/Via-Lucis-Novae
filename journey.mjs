@@ -18,19 +18,42 @@ export function lightDelay(lightYears){
  if(typeof lightYears!=='number'||!Number.isFinite(lightYears)||lightYears<0||lightYears>1000000)throw new RangeError('Enter a distance from 0 to 1,000,000 light-years');
  return {years:lightYears,days:lightYears*365.25};
 }
+// Local, opt-in narrative snapshots; adapted from the Vault's draft and rewind patterns.
+export const JOURNEY_VERSION=1;
+export const JOURNEY_LIMIT=200;
+export function validateJourneySnapshot(input){
+ if(!input||input.schemaVersion!==JOURNEY_VERSION||typeof input.current!=='string'||!Object.hasOwn(scenes,input.current)||!Array.isArray(input.history)||input.history.length>JOURNEY_LIMIT)throw new RangeError('Unsupported or invalid journey');
+ const route=[...input.history,input.current];
+ for(const id of route)if(typeof id!=='string'||!Object.hasOwn(scenes,id))throw new RangeError('Unknown scene');
+ for(let i=1;i<route.length;i++)if(route[i]==='home'&&route[i-1]!=='home')continue;else nextScene(route[i-1],route[i]);
+ return {schemaVersion:JOURNEY_VERSION,current:input.current,history:[...input.history]};
+}
+export function saveJourneySnapshot(storage,snapshot){
+ const valid=validateJourneySnapshot(snapshot);storage.setItem('via-journey-v1',JSON.stringify(valid));return valid;
+}
+export function loadJourneySnapshot(storage){
+ const raw=storage.getItem('via-journey-v1');return raw===null?null:validateJourneySnapshot(JSON.parse(raw));
+}
+
 export function mountJourney(doc){
  const title=doc.getElementById('journey-title'),text=doc.getElementById('journey-text'),options=doc.getElementById('journey-options');
  if(!title||!text||!options)return;
  let current='table',history=[];
+ const pushHistory=()=>{history.push(current);if(history.length>JOURNEY_LIMIT)history.shift();};
  const back=doc.getElementById('journey-back'),home=doc.getElementById('journey-home'),reset=doc.getElementById('journey-reset'),science=doc.getElementById('journey-science');
  function render(focus=false){
   const scene=scenes[current];title.textContent=scene.title;text.textContent=scene.text;options.replaceChildren();
-  for(const [id,label] of scene.choices){const b=doc.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>{history.push(current);current=nextScene(current,id);render(true)});options.append(b);}
+  for(const [id,label] of scene.choices){const b=doc.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>{pushHistory();current=nextScene(current,id);render(true)});options.append(b);}
   back.disabled=history.length===0;science.hidden=current!=='highway';if(focus)title.focus();
  }
  back.addEventListener('click',()=>{if(history.length){current=history.pop();render(true)}});
- home.addEventListener('click',()=>{if(current!=='home'){history.push(current);current='home';render(true)}});
+ home.addEventListener('click',()=>{if(current!=='home'){pushHistory();current='home';render(true)}});
  reset.addEventListener('click',()=>{history=[];current='table';render(true)});
+ const status=doc.getElementById('journey-save-status');
+ const notify=message=>{if(status)status.textContent=message;};
+ doc.getElementById('journey-save')?.addEventListener('click',()=>{try{saveJourneySnapshot(localStorage,{schemaVersion:JOURNEY_VERSION,current,history});notify('Journey saved on this browser.');}catch{notify('Could not save journey. Browser storage may be unavailable.');}});
+ doc.getElementById('journey-resume')?.addEventListener('click',()=>{try{const saved=loadJourneySnapshot(localStorage);if(!saved){notify('No saved journey on this browser.');return;}if(!confirm('Replace the current unsaved journey with the saved journey?'))return;current=saved.current;history=saved.history;render(true);notify('Saved journey resumed.');}catch{notify('Saved journey could not be read. Current journey unchanged.');}});
+ doc.getElementById('journey-forget')?.addEventListener('click',()=>{if(!confirm('Delete the saved journey from this browser?'))return;try{localStorage.removeItem('via-journey-v1');notify('Saved journey deleted. Current scene unchanged.');}catch{notify('Could not delete saved journey.');}});
  const distance=doc.getElementById('light-distance'),result=doc.getElementById('light-result');
  function calculate(){try{const d=distance.valueAsNumber,r=lightDelay(d);result.textContent=new Intl.NumberFormat('en',{maximumFractionDigits:3}).format(r.years)+' Julian years ('+new Intl.NumberFormat('en',{maximumFractionDigits:2}).format(r.days)+' days) for a light signal.';}catch{result.textContent='Enter a valid non-negative distance, up to 1,000,000 light-years.';}}
  distance.addEventListener('input',calculate);calculate();render();
