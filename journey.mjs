@@ -44,6 +44,7 @@ export function mountJourney(doc){
  function render(focus=false){
   const scene=scenes[current];title.textContent=scene.title;text.textContent=scene.text;options.replaceChildren();
   for(const [id,label] of scene.choices){const b=doc.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>{pushHistory();current=nextScene(current,id);render(true)});options.append(b);}
+  const evidence=doc.getElementById('journey-evidence-link');if(evidence)evidence.dataset.scene=current;
   back.disabled=history.length===0;science.hidden=current!=='highway';if(focus)title.focus();
  }
  back.addEventListener('click',()=>{if(history.length){current=history.pop();render(true)}});
