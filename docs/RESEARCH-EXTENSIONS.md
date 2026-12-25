@@ -1,0 +1,6 @@
+# Additional reviewed foundations
+- Buddhist ethics: https://plato.stanford.edu/entries/ethics-indian-buddhism/ — compassion, non-harm, reduction of suffering; distinguish historical cosmological beliefs from empirical claims.
+- Capability approach: https://plato.stanford.edu/archives/fall2025/entries/capability-approach/ — Sen and Nussbaum on substantive freedom and diverse needs; normative framework, not proof of a single policy.
+- Hoffmann and Metz (2017), What Can the Capabilities Approach Learn from an Ubuntu Ethic? https://doi.org/10.1016/j.worlddev.2017.04.010 — relational capabilities and individual/community tensions; avoid treating Africa as a single tradition.
+- Self-determination theory: https://selfdeterminationtheory.org/topics/application-basic-psychological-needs/ — autonomy, competence, relatedness; research-informed design, not a guarantee of individual wellbeing.
+Product translation: optional choices, skill-building, meaningful relationships, accessible resources and freedom to dissent. Test user experience rather than infer spiritual or psychological status. No diagnostic or moral ranking.
