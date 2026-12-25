@@ -1,0 +1,16 @@
+# Research foundations and editorial method
+This is a pluralistic inquiry, not a proof of a metaphysical system. The founder's covenant is personal, not a user agreement.
+## Reviewed starting references
+- Stanford Encyclopedia of Philosophy, Chinese Ethics: https://plato.stanford.edu/archives/sum2026/entries/ethics-chinese/ — relational ethics, character cultivation, harmony without sameness; tensions with individual autonomy must be retained.
+- UNESCO Universal Declaration on Cultural Diversity: https://www.unesco.org/en/legal-affairs/unesco-universal-declaration-cultural-diversity — pluralism, cultural participation and human rights; normative declaration, not experimental proof.
+- UNESCO intercultural dialogue framework: https://www.unesco.org/en/articles/measuring-intercultural-dialogue-conceptual-and-technical-framework — framework for assessing dialogue; not proof every dialogue intervention succeeds.
+- Elinor Ostrom Nobel lecture: https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf — collective choice, monitoring, conflict resolution and nested governance in commons; transfer to fictional cities is a design hypothesis.
+- Wilson et al., Generalizing the core design principles for the efficacy of groups: https://doi.org/10.1016/j.jebo.2012.12.010 — proposed generalisation of commons principles, not universal guarantee.
+- SEP Unity of Science: https://plato.stanford.edu/entries/scientific-unity/ — pluralism and integration without assuming all perspectives equally supported.
+- Twine https://www.twinery.org/ and ink https://www.inklestudios.com/ink/web-tutorial/ — established branching narrative approaches; use a small deterministic graph initially.
+- Participatory Worlds https://participatoryworlds.org/research/participatory-worlds/ — creative contributions and shared fictional canon; distinguish fiction canon from factual claims.
+## Research backlog (not yet verified entries)
+Buddhist compassion and dependent origination; Daoist non-coercion; Hindu dharma and diverse schools; Jain ahimsa; Sikh seva; Jewish justice and repair; Christian neighbour-love; Islamic mercy and justice; Zoroastrian renewal; Bahai unity; African Ubuntu and distinct African traditions; Indigenous traditions only with appropriate community permission; Shinto, Chinese folk traditions, contemporary Pagan traditions, secular humanism, Stoicism, Aristotle, pragmatism, capabilities approach, existentialism, disability justice and environmental ethics. Track subtraditions, geographic/language gaps and disagreements. Do not claim exhaustive representation or universal agreement.
+Long chopsticks: present as circulating allegory with uncertain provenance; do not assert Chinese/Buddhist origin without source. Heaven/hell as social metaphor is optional, not theological fact.
+## Claim schema
+id, statement, type, evidenceStatus, sources (author/title/url/date/page), scope, limitations, counterevidence, cultural attribution, reviewer, review date, revision history. Labels: established (green), supported (blue), reasoned possibility (teal), open hypothesis (amber), hope (purple), symbolism/tradition (grey), challenged (red). Text labels mandatory; distinguish tradition/fiction from empirical status. Hope never upgrades evidence. Corrections public; no consensus-as-proof. Separate constructive potential from confidence.
