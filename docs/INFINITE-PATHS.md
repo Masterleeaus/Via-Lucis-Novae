@@ -1,0 +1,10 @@
+# Infinite Paths — Cities of Light
+Founder direction: indefinitely extensible paths, returning to one's own existence to reinforce and fulfil it, or exploring a universe of worlds, possibilities and realities and helping trapped worlds become free.
+## Core narrative loop
+Home -> encounter -> discovery -> choice -> consequences -> reflection -> return home or continue. Home is the user's real life and optional private fictional home world; distinguish them explicitly. Return is always available, never a failure. Translate insights into optional practical actions, not obligations.
+## Worlds
+Fictional worlds may face scarcity, coercion, isolation, misinformation, unequal access or rigid institutions. Residents have their own agency and can reject outside help. Explore listening, cooperation, institutional reform, accessible technology and locally chosen solutions. Freedom is not imposed by a saviour; no conquest, compulsory belief or moral ranking. Worlds may remain unresolved. Speculative realities are narrative possibilities, not evidence of actual trapped worlds or supernatural duties.
+## Extensibility
+Versioned world and episode graph: stable IDs, local rules, inhabitants, perspectives, dilemmas, choices, effects, sources, return edges, canon status. Generate new branches from reusable templates; deterministic free core, optional consent-based AI for private fictional worlds with clear labels, source grounding, budget limits and review before collective publication. Users can fork, revisit, undo, export and stop. No infinite generation loop or engagement pressure. Preserve founding canon and cultural differences.
+## Release
+P0: two tables -> first city -> meaningful choice -> homecoming or onward exploration. P1: world templates, persistent private worlds, multiple endings, reviewed community contributions and optional AI. P2: cross-world relationships and episodic distribution. Tests: every branch has a safe exit, no compulsory beliefs, no false factual claims, local privacy, accessible navigation, bounded costs. Coordinate #1 #11 #16 #19 #20.
