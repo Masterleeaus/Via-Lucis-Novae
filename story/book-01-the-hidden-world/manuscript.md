@@ -267,25 +267,309 @@ But the question remained.
 
 *Seoul, South Korea — December 2019*
 
-Han Ji-woo had become a biotechnology researcher because he wanted to understand how life continually reinvented itself.
+Ninety-three years had passed since the Christmas dinner.
 
-While visiting his mother, he discovered an old notebook among his family's possessions. Its pages contained observations about cooperation, human behaviour and the apparent contradiction between humanity's extraordinary abilities and its inability to live peacefully.
+The house was gone. The people who had gathered around its tables had become faces in photographs, names in family stories, and eventually names that nobody could place.
 
-The final pages contained two recurring symbols.
+But the notebook had survived.
 
-A line and a circle.
+Han Ji-woo found it beneath a pile of receipts while helping his mother clear a cupboard in her apartment. He had promised to finish the cupboard before lunch, a promise that looked increasingly ambitious.
 
-Ji-woo found himself strangely drawn to them, although he knew nothing about their origin.
+“Can I throw these out?”
 
-At work, he was researching relationships between microorganisms and their hosts. His studies had taught him that evolution was not simply a competition between isolated organisms. Genetic exchange, symbiosis and cooperation had also helped shape the living world.
+His mother examined the receipts.
 
-Yet humanity often described nature as though everything existed only to consume or defeat everything else.
+“Not those.”
 
-He wondered how much of reality people misunderstood because they had learned to look at it primarily through fear.
+“They're twelve years old.”
 
-News of an unfamiliar respiratory illness began appearing.
+“Then another day won't hurt them.”
 
-Within months, his research would take an entirely unexpected direction.
+He put them back. There were scientific questions he found considerably easier than deciding what constituted rubbish in his mother's house.
+
+The notebook was small enough to fit in one hand. Its cover had faded to the colour of dried leaves. Some of the paper had come loose from the binding, and he supported it from beneath before opening it.
+
+“Whose was this?”
+
+His mother glanced over.
+
+“Someone from your great-grandfather's generation. Your grandmother kept it.”
+
+“Do you know his name?”
+
+“I remember hearing Jun-ho. There were several people whose names I heard as a child. I wouldn't want to tell you the wrong one.”
+
+He looked again at the handwriting.
+
+“Did you read it?”
+
+“Some of it. Whoever wrote it asked rather difficult questions.”
+
+Ji-woo smiled. His mother had been saying the same thing about him since childhood.
+
+He set the notebook aside and returned to the cupboard.
+
+By the time they finished, the kitchen was filled with the smell of dinner. His mother placed portions into containers before bringing the dishes to the table.
+
+“You're feeding half the building again,” he said.
+
+“Only the people who need feeding.”
+
+“How do you know who needs it?”
+
+“Sometimes I ask.”
+
+He laughed.
+
+She gave him a container and pointed towards the door.
+
+“Would you mind taking that upstairs?”
+
+There was no elaborate explanation. No discussion about whether helping one neighbour would make a measurable difference to the world. There was simply a person upstairs, and something to eat downstairs.
+
+Ji-woo took the container.
+
+---
+
+That evening, he returned to the notebook.
+
+Many of the entries were difficult to decipher. The handwriting changed as the pages progressed; certain words appeared in the margins, squeezed around older observations. There were accounts of the price of food and descriptions of conversations with relatives. There were questions about faith, work, and whether people could remain kind when kindness became inconvenient.
+
+He recognised a detail from a family story: an extra bowl at Christmas.
+
+There followed an account of two rooms, their tables and their impossibly long chopsticks. The writer described a visitor who had wronged a neighbour, and the argument that followed his arrival.
+
+Someone had underlined a question more than once.
+
+*Why do people sometimes refuse to do what they already know would make life better?*
+
+Ji-woo rested his finger beside the sentence.
+
+He did not agree with all the notebook's assumptions. Sometimes people disagreed about what would make life better. Sometimes the most generous course was not obvious, or carried a cost that another person would have to bear.
+
+Still, he understood the question.
+
+In his own work, he had become interested in the circumstances under which living organisms benefited from their relationships with others, and the circumstances under which those relationships broke down. The question was different from the one on the page. Organisms were not necessarily making moral decisions. But there was something about the contrast between cooperation and competition that drew him back.
+
+He turned a fragile page.
+
+A vertical line stood beside a circle.
+
+Below the two marks was a later-looking drawing of several smaller circles inside a larger one. The difference in handwriting made him hesitate. Had the same person drawn both? Had somebody else added the second drawing years afterwards?
+
+He could not tell.
+
+What he did feel was an unexpected familiarity, like hearing the beginning of a song whose next note would not come.
+
+He closed the notebook gently, and asked his mother if he could borrow it.
+
+“Only if you promise to bring it back.”
+
+He promised.
+
+---
+
+At the laboratory in Daejeon, Dr Seo Min-jung had covered the meeting-room whiteboard in questions.
+
+Ji-woo recognised his own graph in the centre of it.
+
+“That's a rather aggressive number of arrows.”
+
+“Your explanation has a rather aggressive number of assumptions.”
+
+She handed him a marker.
+
+Their group investigated interactions between microorganisms and their hosts. In the preceding months, two observations had appeared to support a proposed relationship, but the measurements were noisy and alternative explanations remained. Ji-woo had spent the previous evening revising the interpretation.
+
+Min-jung pointed to a graph.
+
+“What would you expect to see if your explanation were wrong?”
+
+He began to answer, then stopped.
+
+She waited.
+
+“I'd need to separate those two possibilities.”
+
+“Yes.”
+
+He disliked the question because it was good. He had brought the group an attractive explanation of the results, but it had not yet earned the confidence with which he had presented it.
+
+“You're doing it again,” she said.
+
+“What?”
+
+“Falling in love with your hypothesis.”
+
+“Someone has to.”
+
+“No. Someone has to test it.”
+
+He laughed, crossed out a sentence on the board and replaced it with a question.
+
+The two of them worked well together, although not always comfortably. Min-jung disliked his tendency to see connections before he could establish them. He disliked her ability to dismantle a beautiful explanation in three sentences. They both knew that the group would be poorer without the other.
+
+Later, while preparing for a presentation, Ji-woo brought up an illustration of a mitochondrion.
+
+“Look at this,” he said.
+
+“I have seen a mitochondrion before.”
+
+“I'm thinking about its history.”
+
+Mitochondria descended from bacteria that became integrated into the ancestors of complex cells. Their bacterial ancestry could still be traced in features of their genetic systems. Across immense stretches of evolutionary time, the relationship had changed so profoundly that the descendants of those bacteria were no longer independent organisms of the kind their ancestors had been.
+
+He thought about all the ordinary movements his body made each day, supported by processes taking place within cells. The energy needed to walk to the station, lift a bowl or carry a bag of groceries depended in part on a cellular inheritance far older than humanity.
+
+“Something that existed separately became part of something neither ancestor had been,” he said.
+
+“Over a very long time.”
+
+“Yes. And it changed what life could do.”
+
+Min-jung looked at the illustration.
+
+“Don't make it a love story.”
+
+“Why not?”
+
+“Because we don't know the circumstances of the original association. And integration doesn't necessarily mean equality or freedom.”
+
+He considered that.
+
+“So we can say a relationship produced new possibilities.”
+
+“We can say that in this case, yes.”
+
+“And that competition isn't the only source of evolutionary change.”
+
+“Also yes.”
+
+He grinned.
+
+“Look at that. Agreement.”
+
+“Write down the limitations before you celebrate.”
+
+He did.
+
+---
+
+A few days later, Ji-woo was reading about another kind of evolutionary inheritance.
+
+Retroviruses had left genetic traces in the ancestors of many animals. Most of those inherited sequences did not perform the functions of an infectious virus. Some, however, had acquired new roles in their hosts.
+
+One example fascinated him: syncytins, proteins derived from ancient retroviral envelope genes, involved in the fusion of cells that helped form the placental interface.
+
+He read the paper again.
+
+The finding was not that viruses had deliberately created a placenta, nor that infection was secretly beneficial. It was that evolution could make use of an inherited feature in ways very different from its earlier function.
+
+He remembered the question in the notebook.
+
+A colleague set coffee beside his elbow.
+
+“You've been looking at that for twenty minutes.”
+
+“Have I?”
+
+“Have you discovered the meaning of life?”
+
+“No.”
+
+“Good. Meeting in ten minutes.”
+
+Ji-woo saved the article.
+
+He resisted the urge to turn the finding into a general principle about suffering. A harmful event did not become good because something useful could follow it. There were losses that could not be repaired, and there was no promise that adversity would make anyone stronger.
+
+But the capacity for change was real.
+
+That was extraordinary enough.
+
+---
+
+On Christmas Eve, he took the train back to Seoul.
+
+The carriage was warm, its windows reflecting the passengers as the evening darkened. A child across the aisle slept against a parent's shoulder. Ji-woo read three pages of the notebook and then put it away, afraid that its fragile binding would suffer another journey.
+
+His mother had invited relatives and neighbours to dinner. One guest, a man who had recently lost his job, insisted that he was not especially hungry.
+
+Ji-woo's mother set a bowl before him.
+
+“Then have a little.”
+
+The man smiled, embarrassed.
+
+Ji-woo recognised the gesture before he could say why.
+
+He looked down at his hands.
+
+For an instant he imagined another room, lower and darker, its floor warm beneath him. Someone stood in a doorway. The scent of rice and broth seemed unusually vivid. The feeling was not quite a memory, but it carried something of a memory's intimacy.
+
+Then his mother asked him to pass a dish.
+
+He did.
+
+The impression faded.
+
+He had read about that dinner repeatedly. It was hardly surprising that his mind had constructed a scene from it. He could not remember whether the warmth or the doorway had been mentioned on the page, and he was not going to turn an uncertain recollection into evidence of anything.
+
+“Are you all right?” his mother asked.
+
+“Just thinking.”
+
+“You do too much of that.”
+
+He smiled and helped her serve the food.
+
+The man beside him began talking about his former workplace. Ji-woo listened. He did not have a job to offer him or a solution to his problems. But when the man asked whether he knew anyone in a related industry, he said he would make an enquiry.
+
+Later, he wrote the name down so he would not forget.
+
+---
+
+Outside, the cold made him draw his coat closer.
+
+The lights of the city concealed most of the stars. A few were visible between buildings.
+
+Ji-woo remembered a lesson he had been taught long before becoming a researcher. Much of the carbon, calcium and iron within him had been formed through processes involving earlier generations of stars and stellar explosions. Those elements had become part of the material from which the solar system formed.
+
+The history of his body extended further back than biology.
+
+He held his hand out beneath a streetlight. The skin, the bones and the blood looked entirely ordinary. Yet their constituent matter had histories measured on scales he could scarcely imagine.
+
+He had understood this intellectually for years. That evening it struck him differently.
+
+Matter that had existed long before Earth could now form part of a person standing in the cold, asking where that matter had come from.
+
+He did not need a hidden explanation to find that remarkable.
+
+From the apartment above came a familiar voice calling his name.
+
+He went inside.
+
+---
+
+On 31 December, Ji-woo was reading at home when a message from Min-jung appeared.
+
+*Have you seen this? Reports of unexplained pneumonia in Wuhan.*
+
+He opened the article. There was little information, and much that remained unknown.
+
+*Worth following,* he replied.
+
+He had no way of knowing what the coming months would bring.
+
+Before putting his phone away, he opened the old notebook. He took a fresh piece of paper rather than writing on the fragile pages.
+
+On it he wrote a question.
+
+*If life has spent billions of years developing connections, what might become possible if we learned to understand them better?*
+
+He placed the paper between the pages.
+
+For now, it was only a question.
 
 ### Chapter 3 — The Year of Fear
 
