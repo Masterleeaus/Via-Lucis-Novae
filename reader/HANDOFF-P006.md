@@ -1,0 +1,2 @@
+# VLN-A3 P006 — chapter four
+A1 P004 and A2 PR #28 chapter four reviewed. Reader now supports chapters 1–4. Log scale uses representative real sizes with source link and text alternatives; fictional network is separate, unmeasured, abstract. Permission, translation and pause choices reconverge without scoring. No new canon or manuscript edit. Base a8225397737da8effa2c1c810c95096b5ffe1bd7. A1: review visual continuity and Nari depiction; A2: review biology size examples and source coverage. Browser and cultural review pending. PR #29. Next chapter: Ari and contested records.

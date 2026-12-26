@@ -1,0 +1,2 @@
+# A3 reader — chapters 1–2
+Uses canonical manuscript dynamically, no copied prose. Chapter 2 adds notebook gallery, historical transition and city artwork. Symbolic original SVGs, not archival reconstructions. Chapter 1 interactive graph unchanged. A2 PR #28 reviewed: narrative and historical review pending. A1 P002 visual instructions incorporated. Tests verify chapter isolation and saved progress. Serve via HTTP for browser review. A1/A2: review the uncertain provenance of the notebook marks and contemporary setting. No real supernatural claim. No deployment.
