@@ -7,51 +7,261 @@ First manuscript draft — fictional narrative; not a claim about real hidden ci
 
 *Seoul, Korea — 25 December 1926*
 
-The floor was warm beneath Jun-ho's feet, although winter had settled over the city.
+The first thing Jun-ho noticed was the empty bowl.
 
-His family had invited members of their church community to share Christmas dinner. Neighbours arrived with small contributions of food, and his mother rearranged the low tables whenever another guest appeared.
+He counted the people twice. Twelve, including himself. His mother had set out thirteen places, and the extra bowl was not even cracked.
 
-Jun-ho's grandfather told the children a story about two rooms, each containing enough food for everyone. The people in both rooms had chopsticks too long to feed themselves.
+“Are we expecting somebody else?”
 
-In one room, they starved. In the other, they fed one another.
+“Perhaps,” she said, lifting the lid from the rice.
 
-"Which room is heaven?" his grandfather asked.
+“Who?”
 
-"The second," Jun-ho answered.
+“Somebody who hasn't arrived.”
 
-"And what is the difference between the rooms?"
+This seemed to Jun-ho a particularly unhelpful answer.
 
-Jun-ho looked at the food.
+He was sitting near the warmest part of the floor, where the heat from the kitchen fire gathered beneath the stones. His grandfather had surrendered that place to the children on the condition that they stopped pushing one another. Outside, the afternoon had darkened early. Each time somebody opened the door, cold air slipped across the room and disappeared beneath the smell of broth.
 
-"Nothing."
+Their church friends had brought what they could. One neighbour carried a small covered dish; another apologised for arriving with nothing. Jun-ho's mother took her coat before she could finish apologising.
 
-His grandfather smiled.
+“Then you have brought yourself.”
 
-Later, an unexpected visitor arrived. A man whom several neighbours disliked. Some remembered things he had done that had caused considerable hardship.
+The woman smiled, but Jun-ho noticed how quickly she looked away.
 
-Jun-ho's mother nevertheless offered him a place.
+He had heard the adults talking about work and money throughout the winter. Since Korea had come under Japanese rule, Grandfather sometimes said, a person could find that decisions about his own country were being made in rooms he would never enter. Jun-ho did not understand the full meaning of that. He understood what happened when somebody lost work. A bowl grew smaller. A child stopped coming to play. An adult began answering questions with silence.
 
-"Why would you feed him?" Jun-ho whispered.
+His mother had stretched the meal across several low wooden tables. She asked him to carry the spoons, and he arranged them carefully, leaving the thirteenth untouched.
 
-"Because he is hungry."
+When everyone had settled, they bowed their heads. Grandfather offered a short prayer of thanks. There was no great speech, no promise that winter would be gentle. He asked that they remember those who had less than they did.
 
-"But what about what he did?"
+Then the children began talking all at once.
 
-"Feeding him does not make what he did right."
+“Tell us about heaven,” one demanded.
 
-Jun-ho watched the stranger lower his head as another bowl was placed before him. He wondered whether protecting goodness required refusing it to people who had done wrong.
+“Which part?”
 
-For a moment, an unfamiliar memory surfaced: another table, another family, another language.
+“Where we go when we die.”
 
-Then it disappeared.
+Grandfather rubbed his hands together.
 
-Before going to sleep, he opened his notebook and drew a vertical line beside a circle.
+“I cannot tell you what I have not seen. But I can tell you a story.”
 
-He could not explain why.
+He picked up a pair of chopsticks.
 
-Beneath the symbols, he wrote a question.
+“Imagine two rooms. In each there is a table with enough food for every person. But everyone has chopsticks so long that they cannot bring the food to their own mouth.”
+
+He held his arms out as far as they would go. A little girl attempted the movement and nearly knocked over her brother's bowl.
+
+“In the first room, the people grow angry. They snatch food from one another. Some pile it up beside themselves, certain that if they have enough, they will survive. Yet they cannot eat it.”
+
+“Why don't they use their hands?” asked the little girl.
+
+“Because your grandfather is telling a story,” her brother said.
+
+Grandfather laughed. “A reasonable question. In this story, they cannot.”
+
+“And the other room?” Jun-ho asked.
+
+“In the other room, they discover that their chopsticks can reach somebody else's mouth quite easily.”
+
+He held out a piece of food to Jun-ho, who accepted it.
+
+“They feed one another.”
+
+The little girl clapped.
+
+“Then the second room is heaven,” Jun-ho said.
+
+“And what is different about the rooms?”
+
+He considered the question. The tables were the same. The food was the same. Even the troublesome chopsticks were the same.
+
+“Nothing.”
+
+Grandfather put his chopsticks down.
+
+“Perhaps heaven is not always somewhere else.”
+
+Jun-ho was still thinking about this when someone knocked.
+
+His mother opened the door. For a moment the visitor was only a shape against the darkness. Then Jun-ho recognised him.
+
+Mr Park.
+
+The man's coat looked thinner than Jun-ho remembered. His hands were tucked beneath his arms. He began to speak, then stopped when he saw the people inside.
+
+One of them, Mr Choi, stood immediately.
+
+“No.”
+
+The room changed. Conversation fell away as though someone had shut a second door.
+
+Jun-ho remembered an afternoon several months earlier when Mrs Choi had come to their house. She had spoken quietly to his mother while her children waited outside. Mr Park had disclosed a private arrangement to a man who controlled access to their work. Afterwards, the family had lost the income they depended upon.
+
+Jun-ho did not know everything that had happened. He knew that his mother had brought rice to the Choi household. He knew that Mr Choi, who once laughed louder than anyone, had not laughed much since.
+
+“What do you want?” Mr Choi asked.
+
+Mr Park looked down.
+
+“I heard there was a gathering.”
+
+“And you thought you could simply come?”
+
+“I can go.”
+
+He took half a step backwards.
+
+Jun-ho's mother glanced at the empty bowl.
+
+“You may eat,” she said.
+
+Mr Choi stared at her.
+
+“After what he did?”
+
+“I remember what he did.”
+
+“Do you? My children remember it every morning.”
+
+She did not look away.
+
+“Yes. And you have every right to be angry.”
+
+For a moment Jun-ho thought she would change her mind.
+
+“Giving him food does not restore my trust in him,” she continued. “Nor does it erase his responsibility. I will not ask you to pretend otherwise.”
+
+She took the spare bowl and placed it at the far end of the room.
+
+“But I will not make hunger my instrument of punishment.”
+
+Mr Park did not move until she gestured towards the place.
+
+Mr Choi sat down again, although he kept his eyes on his own food. His wife gathered her things. Jun-ho's mother went to her.
+
+“Would you like me to walk with you?”
+
+“No. I need to go home.”
+
+His mother wrapped a portion of the meal for her. She did not ask her to stay.
+
+Jun-ho watched the door close. He felt a sudden, unreasonable wish that the stranger had never come. The evening had been good before him. The people had been happy. Grandfather's story had made everything seem simple.
+
+Now even the food tasted different.
+
+Mr Park ate slowly. At one point he began to turn towards Mr Choi, but stopped.
+
+“I owe your family more than an apology,” he said at last.
+
+Mr Choi looked up.
+
+“You do.”
+
+There was no embrace. No arrangement was made that night. Nobody knew whether the man's words would be followed by action.
+
+When the children began talking again, Jun-ho noticed that his mother was eating less than she had served to everyone else. He wanted to ask why she had given anything to someone who had already taken so much.
+
+Instead, he moved the dish nearest him towards her.
+
+She thanked him.
+
+Later, the visitor returned the bowl. He thanked his mother without meeting her eyes and went out into the cold.
+
+Jun-ho wondered whether he felt grateful, ashamed, or merely relieved that he had found a meal. It irritated him that he could not know.
+
+Grandfather helped him collect the spoons.
+
+“Are good people supposed to love everyone?” Jun-ho asked.
+
+“That is a large question for somebody holding dirty dishes.”
+
+“Even people who hurt them?”
+
+Grandfather stopped beside the doorway.
+
+“You can refuse to become cruel without allowing cruelty to continue.”
+
+“Would you trust him?”
+
+“Not yet.”
+
+“Would you let him hurt Mr Choi again?”
+
+“No.”
+
+“Then why feed him?”
+
+“Because refusing him food would not give Mr Choi his livelihood back.”
+
+Jun-ho frowned.
+
+“But I wanted him to suffer.”
+
+Grandfather waited.
+
+“I wanted him to know how it felt,” the boy added.
+
+“Those are feelings worth understanding.”
+
+Jun-ho put the spoons down.
+
+“Does that make me bad?”
+
+“It makes you someone who is angry. What you do with your anger is another question.”
+
+Grandfather rinsed a bowl.
+
+“Do not be afraid of discovering something unpleasant about yourself. Be afraid of refusing to examine it.”
+
+Jun-ho thought of the two rooms again. He had imagined the people in the first room as strangers: foolish, selfish people he would never become. Now he was less certain. If Mr Park had been sitting opposite him in that first room, would he have lifted his chopsticks?
+
+He could not answer.
+
+When the last visitors left, his mother brought out the bedding. The room that had been a dining room became a place to sleep. The heat beneath the floor was beginning to fade, and Jun-ho pulled the covers around his shoulders.
+
+He heard his mother moving quietly in the next room. He hoped Mrs Choi was home safely. He hoped Mr Park would keep his word. He hoped, too, that Grandfather would not ask him again about the two rooms.
+
+Then something strange happened.
+
+A table appeared in his mind.
+
+Not the table he had just helped clear. Another one, in a room he had never visited. The people surrounding it spoke in sounds he could not understand. Their clothing was unfamiliar. Somebody was laughing, and somebody else was holding out a hand.
+
+For an instant, the feeling that came with the image was so powerful that he missed them.
+
+He sat up.
+
+The room was dark. His grandfather was asleep. There was no other table, no laughter, no hand reaching towards him.
+
+Jun-ho tried to bring the image back. The harder he tried, the less remained. Perhaps he had been dreaming. Perhaps he had heard some forgotten story and his mind had made a picture from it.
+
+He was not sure.
+
+He reached for the small notebook in which he kept questions and things he meant to remember. With the stub of a pencil, he drew a vertical line.
+
+Beside it, he drew a circle.
+
+Neither drawing was unusual. Yet he felt that he had put them in that order for a reason he could not explain.
+
+He turned the notebook sideways, then back again. The marks offered him nothing more.
+
+Beneath them, he wrote:
 
 *What have we forgotten about ourselves?*
+
+He thought about crossing out the word *we*. It was his question, after all. His strange dream.
+
+But he left it as it was.
+
+Outside, the city continued through the longest hours of the night. Somewhere, a family was eating the food his mother had wrapped. Somewhere else, a man was walking home with a little warmth inside him and a debt he had not yet repaid.
+
+Jun-ho closed the notebook.
+
+By morning, the floor would be cold. There would be work to do, and the world would not have changed merely because twelve people had shared their dinner with a thirteenth.
+
+But the question remained.
 
 ### Chapter 2 — The Forgotten Notebook
 
