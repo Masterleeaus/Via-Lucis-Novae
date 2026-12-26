@@ -575,61 +575,591 @@ For now, it was only a question.
 
 *Daejeon, South Korea — March 2020*
 
-The pandemic changed everything.
+By March, the world had become afraid of its own breath.
 
-Ji-woo watched familiar streets empty, families become separated and healthcare workers struggle to protect their communities.
+Ji-woo noticed it in the small adjustments people made around one another. A conversation stopped when someone coughed. A passenger moved to an empty seat. At his apartment door, a neighbour who ordinarily insisted on talking for several minutes offered a wave instead.
 
-He was frightened too.
+His mother called every evening.
 
-But during an unrelated experimental investigation of microbial communication, he encountered a pattern that did not fit his equipment's expected behaviour.
+“Have you eaten?”
 
-His colleague, Dr Seo Min-jung, insisted they eliminate every ordinary explanation before considering an extraordinary one.
+“Yes.”
 
-They repeated the observations using independent instruments. They checked their assumptions. They invited other researchers to challenge their findings.
+“Are you wearing your mask?”
 
-Within the fictional experiment, the pattern persisted.
+“Yes, Mother.”
 
-It appeared to respond to changes in their attempts at communication.
+“And are you sleeping?”
 
-Ji-woo remembered reading about ancient viral genes that had become integrated into mammalian DNA, some eventually contributing to the development of the placenta.
+He hesitated.
 
-Something associated with infection had also contributed to the processes that sustain new life.
+“Sometimes.”
 
-For the first time, he considered an unsettling possibility.
+She sighed. He could picture her expression with remarkable precision.
 
-Perhaps his understanding of the microscopic world was incomplete in ways he could scarcely imagine.
+Outside a pharmacy near his apartment, a queue had formed for masks. Supplies were limited, and people were learning to organise their purchases around new restrictions. An elderly man ahead of him leaned against the wall. When a younger woman noticed, she offered him her place.
 
-The illness itself remained dangerous. Protecting people remained essential.
+He protested. She insisted.
 
-But fear was no longer his only response to the unknown.
+Nobody applauded. Nobody took a photograph.
+
+Ji-woo remembered the extra bowl in the notebook. Generosity had not disappeared simply because people were frightened. Sometimes it looked different from the way he had imagined it as a child. Sometimes it meant keeping a distance.
+
+He bought his masks and went home.
+
+Early on 12 March, a message from Min-jung interrupted his sleep. The World Health Organization had characterised COVID-19 as a pandemic the previous day in Geneva.
+
+He read the announcement twice.
+
+There was no single sentence in it that made his mother more vulnerable than she had been an hour earlier. Nevertheless, he wanted to call her.
+
+He waited until morning.
+
+“You called last night,” she said.
+
+“I know.”
+
+“Has something happened?”
+
+“Not to me.”
+
+She understood the answer.
+
+“Ji-woo, being frightened won't make me safer. But the things we do for one another might.”
+
+He promised to be careful. She promised to ask a neighbour for help if she needed it, rather than attempting everything herself.
+
+After they finished speaking, he looked at the empty container on his kitchen counter. It had once held food she had insisted he take home.
+
+For the first time in his life, the vulnerability of people he had never met seemed inseparable from his own. Across countries and languages, families were making similar calls. Some were receiving answers they would never forget.
+
+Whether that shared vulnerability would bring people together or drive them apart was something he could not predict.
+
+---
+
+Several days later, Min-jung found him reading a paper on marine viruses.
+
+“Planning a holiday?”
+
+“Somewhere microscopic, perhaps.”
+
+He turned the screen towards her. The paper described the contribution of viruses to marine ecosystems. When infection caused microbial cells to break apart, some of their contents became available to other organisms. This redistribution of material could alter the cycling of carbon and other nutrients.
+
+“The viral shunt,” she said.
+
+“Exactly. Look at the difference between what happens to an individual organism and what happens to the wider system.”
+
+“That doesn't make it particularly pleasant for the organism being destroyed.”
+
+“No.”
+
+“Nor does it make every consequence beneficial.”
+
+He nodded. He was beginning to recognise the moments when an interesting observation tempted him into saying more than the evidence allowed.
+
+“I'm wondering how much we miss by looking at things in isolation.”
+
+She considered that.
+
+“That is a good question.”
+
+“Finally.”
+
+“Don't get accustomed to it.”
+
+She returned to her desk.
+
+Ji-woo thought about the processes that had transformed Earth long before human beings existed. Microorganisms had helped shape the atmosphere and the cycling of matter through oceans and soils. They were not all partners, and the relationships between them were not all peaceful. A process that sustained one community might undermine another.
+
+Nature did not fit neatly into the moral categories people used to describe their own intentions.
+
+That did not mean suffering was unimportant. It meant that understanding an event required more than deciding which label to give it.
+
+He saved the paper and returned to the group's ordinary work.
+
+---
+
+The first unusual observation arrived on a Thursday afternoon.
+
+Their ongoing investigation concerned microbial ecosystems, not the coronavirus. Ji-woo was reviewing a recording when he noticed a repeating arrangement in a section of the display that usually attracted little attention.
+
+He marked it as a possible fault.
+
+The following morning, he saw a similar arrangement. It was not identical. He checked the earlier recording, then asked Min-jung to look.
+
+“Interference,” she said.
+
+“Probably.”
+
+They agreed not to give the feature a name that implied an explanation. In the shared record, it became simply an unresolved observation.
+
+There were several candidates: a fault in the equipment, an error in the way the software represented the recordings, a recurring environmental influence, or a process in the system that they had failed to recognise.
+
+Over the following weeks, some apparent repetitions disappeared when errors were identified. One feature remained difficult to account for.
+
+Min-jung was concerned that their attention itself might be distorting what they noticed. Once Ji-woo had pointed out the arrangement, everyone knew what to look for.
+
+They sought independent opinions and preserved the original recordings alongside their interpretations. Some colleagues saw little of interest. One suggested the pattern was a property of the representation rather than the underlying system.
+
+Ji-woo disliked hearing that. He wrote it down anyway.
+
+One evening, Min-jung found him staring at the display.
+
+“I don't like data that refuses to behave,” she said.
+
+“Perhaps it doesn't know what you expect of it.”
+
+“Then it can explain itself.”
+
+He laughed. She returned to her notes.
+
+But the remark stayed with him.
+
+What would it mean for something to explain itself?
+
+---
+
+There was nothing resembling language in the recordings. No words, no familiar counting sequence. There were arrangements that returned, separated by intervals in which the feature was difficult to distinguish from the background.
+
+Ji-woo drew a few simplified shapes on paper.
+
+Something about the drawing bothered him. He reached for the notebook he had borrowed from his mother, still protected in its folder.
+
+He opened it to the page containing the line and circle. Nearby, the later-looking drawing of nested circles seemed uncomfortably familiar.
+
+Min-jung examined both pages.
+
+“You've simplified these recordings into circles.”
+
+“Yes.”
+
+“And this person drew circles.”
+
+“Yes.”
+
+“Circles are easy to draw.”
+
+He laughed, but his disappointment was genuine.
+
+“The resemblance could be nothing.”
+
+“It could. If there's something more specific, show me that.”
+
+They placed the pages side by side. The differences were more obvious than he had expected.
+
+Min-jung returned the notebook to its folder.
+
+“Keep it. But don't use it to decide what we are looking at.”
+
+He appreciated the distinction. The old notebook mattered to him in a way the recordings did not yet deserve to matter. He needed to keep those two kinds of significance separate.
+
+---
+
+A change in the representation became apparent as March gave way to the following weeks.
+
+The team had developed a new interface to display relationships that their previous visualisations had obscured. During ordinary exchanges with it, they began noticing variations that appeared to be associated with their own activity.
+
+The association was inconsistent.
+
+Some anticipated changes never arrived. Other changes occurred when nobody was interacting with the display.
+
+It was possible that the instrument was reflecting its own operation. It was possible that they were finding correspondences in a complicated record because they wanted correspondences to exist.
+
+Min-jung asked that independent researchers examine selected recordings without knowing the preferred explanation.
+
+The assessments came back with considerable disagreement. Nobody could establish communication. Nobody could confidently account for everything either.
+
+The most responsible conclusion was that an aspect of the observation remained unexplained.
+
+Ji-woo sat with that sentence for a long time.
+
+He had spent years studying systems through observation. An unfamiliar process did not need to be intelligent to deserve attention.
+
+Yet another possibility occurred to him.
+
+What if something he was observing could observe him in return?
+
+He kept the question out of the formal conclusions.
+
+---
+
+His mother called while he was still at the laboratory.
+
+“Have you eaten?”
+
+He looked at the untouched meal beside his computer.
+
+“I'm about to.”
+
+“Then eat before it gets cold.”
+
+He did.
+
+Afterwards he returned to the display, thinking about the temptation to demand answers. Discovery had often been followed by exploitation in human history. People had treated unfamiliar places as empty simply because they did not recognise the lives already present there.
+
+If intelligence ever became a serious possibility here, he wanted the group to consider what its obligations might be.
+
+He mentioned the thought to Min-jung.
+
+“That's an ethics question,” she said.
+
+“Yes.”
+
+“Not a finding.”
+
+“No.”
+
+She thought for a moment.
+
+“Still worth discussing.”
+
+They agreed that the unknown should not be treated as either an enemy or a resource by default. They would continue to examine the observation, but without assuming that every unanswered question entitled them to press harder.
+
+Later, Ji-woo watched the display while it changed without his intervention.
+
+A set of isolated forms became an arrangement of connected structures. Smaller features appeared to move between them.
+
+Min-jung returned to the desk and stood beside him.
+
+“What does it look like to you?” he asked.
+
+“I'm not going to say what you want me to say.”
+
+“What do I want you to say?”
+
+“That it looks organised.”
+
+She leaned closer.
+
+“But it does.”
+
+Organisation alone was not evidence of intelligence. Snowflakes, crystals and living systems could all produce elaborate structures without anything resembling a human plan.
+
+Nevertheless, the arrangement was striking.
+
+---
+
+At home, Ji-woo took a fresh piece of paper and placed it inside the old notebook.
+
+*Perhaps one obstacle to discovering unfamiliar life is assuming beforehand what life must look like.*
+
+He thought of the woman at the pharmacy, his mother's phone calls and Min-jung's insistence that their observations should withstand criticism.
+
+Whatever lay ahead, he wanted to retain all three lessons: protect the vulnerable, ask what others need, and accept that a cherished explanation might be wrong.
+
+When he returned to the laboratory, Min-jung was waiting.
+
+“You need to see this.”
+
+She opened a recording. The representation appeared to move outward, revealing a boundary around countless smaller interconnected forms.
+
+It reminded Ji-woo of an aerial photograph of a city.
+
+Except that the scale suggested by the interface was extraordinarily small.
+
+“Is that the system,” he asked, “or the way we're representing it?”
+
+“We don't know yet.”
+
+Neither spoke for a while.
+
+For the first time, Ji-woo seriously wondered whether the search for unfamiliar forms of intelligence might require looking somewhere other than the stars.
+
+He also knew that a compelling picture could be misleading.
+
+He reached for his notebook.
+
+“Let's find out what we're actually looking at.”
 
 ### Chapter 4 — A World Within a World
 
-*Daejeon — June 2020*
+*Daejeon, South Korea — June 2020*
 
-The first successful translation resembled a map.
+For nearly three months, Ji-woo had been searching for an explanation.
 
-Ji-woo initially thought he was observing an unfamiliar cellular structure. Then he noticed patterns resembling organised movement, interconnected settlements and systems of communication.
+The representation on the laboratory display still resembled a city to him, although the comparison had become less useful the longer he looked. There were no recognisable roads or buildings. Some structures expanded and contracted; others appeared to move through networks whose boundaries changed from one recording to the next.
 
-He was not looking at a distant planet.
+Min-jung stood beside him.
 
-He was looking into the first hidden reality.
+“Be careful.”
 
-Its inhabitants explained that their understanding of existence differed radically from humanity's. Larger organisms appeared to them as immense travelling environments, carrying entire communities of life.
+“Of what?”
 
-A human being was, from their perspective, something like a living world.
+“Seeing a civilisation because you want to find one.”
 
-They possessed histories, languages, institutions and disagreements extending across countless generations.
+He nodded.
 
-Some feared humanity. Others regarded larger organisms as partners. A few belonged to ancient communities that had devoted themselves to preserving connections between different forms of existence.
+They had spent weeks considering ordinary forms of self-organisation. Complexity did not establish intelligence. Repetition did not establish intention. Even a seemingly appropriate response could be an artefact of the system through which they observed it.
 
-Ji-woo realised he had made the same mistake he had seen throughout human history.
+Yet the exchanges had become increasingly difficult to describe without using the language of relationships.
 
-He had assumed that beings unlike himself possessed nothing meaningful to communicate.
+One afternoon, an arrangement returned that appeared to correspond to an earlier encounter.
 
-He had confused unfamiliarity with inferiority.
+Ji-woo was tempted to call it a memory.
 
-The first gift began to emerge: the ability, within the story's fictional cosmology, to perceive relationships across previously inaccessible scales.
+Instead, he wrote that the representation was consistent with information about a previous state being retained somewhere in the system.
+
+Somewhere was doing a great deal of work in that sentence.
+
+Min-jung read it and nodded.
+
+---
+
+Their first attempts to understand the exchanges were embarrassingly unsuccessful.
+
+Ji-woo had imagined mathematics might provide common ground. But a relationship expressed in numbers meant little if the parties disagreed about what the numbers represented.
+
+An arrangement that seemed perfectly obvious to him produced nothing he could recognise as an answer.
+
+“Perhaps we're teaching it our language before establishing whether we understand anything about its situation,” Min-jung said.
+
+She pointed towards the display.
+
+“We don't even know what an ordinary interval means from its perspective.”
+
+Ji-woo thought about a mountain, which appeared motionless during the course of a conversation yet changed over geological timescales. A human lifetime was brief in comparison with the life of many stars.
+
+That did not mean time itself flowed differently simply because something was small or large. But processes could operate at very different characteristic rates, and their observers could disagree about what counted as a significant change.
+
+“How do we know we're not interrupting something?” he asked.
+
+“We don't.”
+
+For a while they stopped trying to force each exchange into a familiar sequence.
+
+The display remained quiet.
+
+---
+
+The first encounter that Ji-woo would later describe as a conversation began with a separation.
+
+A small formation moved away from the others and remained isolated. An arrangement appeared that the team recognised from earlier exchanges.
+
+Ji-woo watched another variation emerge.
+
+Over subsequent days, several repeated relationships began to acquire tentative meanings. The interpretations were unstable. A representation that seemed to refer to a place in one exchange could refer to a boundary or a relationship in another.
+
+The earliest useful interpretation was not a name.
+
+*Here.*
+
+*There.*
+
+*Connection.*
+
+The words were human approximations, displayed beside other possible readings. Min-jung insisted that the alternatives remain visible.
+
+An unfamiliar designation appeared repeatedly with the separated formation. They rendered it as Nari, a convenient human name for something that did not map directly onto their spoken language.
+
+Ji-woo found himself saying it aloud.
+
+“Nari.”
+
+He wondered whether the designation referred to an individual, a group, or something for which humanity had no ordinary equivalent.
+
+The next exchanges made him increasingly inclined towards the first possibility. He recorded the uncertainty.
+
+“Where are you?” he asked.
+
+The representation that followed was more confusing than any answer he had imagined.
+
+It showed interlocking boundaries. The structure they had been calling a settlement seemed to belong to another structure, which in turn belonged to a wider system. Changes passed between them.
+
+He had asked a question about location and received something closer to an account of dependence.
+
+Min-jung moved the translation window aside.
+
+“Maybe our question is wrong.”
+
+---
+
+Over the following days, Nari showed them representations of its surroundings.
+
+Certain regions appeared to exchange resources. Others remained isolated or showed signs of disruption. Structures that Ji-woo had first interpreted as architecture seemed equally capable of functioning as biological or communicative systems.
+
+He began to suspect that words like building, road and individual would mislead him.
+
+In familiar biology, cells belonged to tissues, tissues to organs, and organs to organisms. Microorganisms associated with those organisms formed communities of their own. Some relationships benefited both participants, others involved harm, and still others changed depending on the circumstances.
+
+There was nothing in that established science that demonstrated the existence of Nari's world.
+
+But it provided an analogy that helped him consider what the unfamiliar representations might mean.
+
+“What are we to you?” he asked.
+
+The response took a long time to interpret.
+
+*Among the great environments.*
+
+He read the possible translation again.
+
+“Environments?”
+
+“Maybe habitats,” Min-jung said. “Or surroundings. We don't know how broad the term is.”
+
+Another arrangement appeared. Within a large boundary were smaller interconnected regions, and within those regions were further subdivisions.
+
+Ji-woo recognised the nested form.
+
+He looked at his own hands. The familiar distinctions between self and surroundings suddenly seemed less simple than they had the day before.
+
+He was not a single undifferentiated thing. His body contained many kinds of cells and existed in relationship with microorganisms and the wider environment. These were ordinary facts, astonishing enough in themselves.
+
+If Nari's account was being understood correctly, a larger living system was something like a world to its inhabitants.
+
+The possibility made Ji-woo uncomfortable. He had always thought about the environments in which he lived. He had seldom imagined himself as an environment.
+
+---
+
+Not everyone welcomed the exchanges.
+
+A portion of the network withdrew from the region associated with Nari. Other representations appeared to interrupt exchanges. Some of these changes might have had no connection to the researchers at all.
+
+When Nari attempted to explain the reactions, the translations suggested several conflicting attitudes towards the larger environments.
+
+Some communities sought contact. Others associated it with instability and danger.
+
+Ji-woo found the resistance frustrating.
+
+They had barely begun to understand what they were seeing. He wanted to ask about every structure, every repeated pattern, every apparent disagreement.
+
+Min-jung interrupted him.
+
+“What would we do if something appeared above Earth tomorrow and began examining our cities?”
+
+“Try to understand what it wanted.”
+
+“And if it regarded our distrust as an obstacle to its research?”
+
+He looked back at the screen.
+
+He imagined the strangers being impatient with human beings for refusing to cooperate. He imagined them deciding that they knew what was best for everyone.
+
+His frustration began to feel different.
+
+Discovery did not grant him ownership.
+
+“Can we tell Nari that people don't have to answer?” he asked.
+
+“Try. But be careful about the translation.”
+
+They communicated their intention as plainly as the limited interface permitted. Participation should be voluntary. Withdrawal would be respected. They would not treat silence as consent.
+
+Then they stopped.
+
+Hours passed without any recognisable response.
+
+Ji-woo wondered whether they had lost their opportunity.
+
+Min-jung packed her notes.
+
+“If they can refuse us, we need to accept what refusal means.”
+
+Later, another formation approached the region associated with the exchanges.
+
+Ji-woo did not know whether it understood the invitation. But he was relieved that the silence had ended without their attempting to compel a reply.
+
+---
+
+Nari began showing them relationships Ji-woo had previously overlooked.
+
+A change that appeared isolated in one representation could be associated with changes elsewhere. Several pathways seemed to provide alternatives when others became unavailable. The arrangements changed as the wider system changed.
+
+At first, Ji-woo needed the interface to recognise the connections. Gradually, he found himself anticipating some of the representations before they had finished appearing.
+
+He mentioned this to Min-jung.
+
+“You've been looking at them for months,” she said.
+
+“True.”
+
+“You're allowed to get better at your work without inventing a new faculty.”
+
+He smiled.
+
+Yet he had noticed something else. A way of understanding the unfamiliar relationships seemed useful when he returned to some of the group's ordinary observations.
+
+Perhaps he had simply learned a new way to think about complex systems. Perhaps the similarities were superficial. Neither explanation could yet be excluded.
+
+He began recording his expectations before looking at the completed representations, including the occasions when he was wrong.
+
+Nari offered a different interpretation.
+
+*We have shown you how we see.*
+
+Ji-woo read the words, aware that their translation might be incomplete.
+
+“How can I repay you?”
+
+The response arrived slowly.
+
+*Remember that we showed you freely.*
+
+He drew a network in his own notebook, not the inherited one. Several small circles were connected within a larger boundary.
+
+If this was a gift, its value lay not in making another world subject to his will, but in helping him understand that world without requiring it to resemble his own.
+
+He did not know whether anything extraordinary had happened to his perception.
+
+He knew he had learned something worth keeping.
+
+---
+
+Late one evening, an unfamiliar arrangement appeared.
+
+Near its centre was a vertical line beside a circle.
+
+Ji-woo stopped moving.
+
+He took the old notebook from its folder.
+
+Min-jung saw the resemblance.
+
+“Did you show them that page?”
+
+“No. Not intentionally.”
+
+“Did anything from the notebook enter the recordings or interface?”
+
+“Not that I know of.”
+
+She made a note. The possibility of inadvertent influence remained open. They had brought the notebook into the laboratory before. The shapes themselves were common, and the researchers had used simplified circular drawings throughout their work.
+
+She saved the surrounding representation rather than isolating the two marks.
+
+The next exchange produced several tentative translations.
+
+*Known.*
+
+*Remembered.*
+
+*Returned.*
+
+Ji-woo wanted to choose the last one. It was the word that made the most compelling story.
+
+He looked instead at all three.
+
+“Where did you learn those symbols?”
+
+The reply was short.
+
+*There are others who remember.*
+
+Or, according to another possible reading, others who retained the record.
+
+He felt a strange reluctance to ask the next question.
+
+For nearly three months he had wanted an answer. Now he was afraid of what an answer might require him to reconsider.
+
+He thought of the boy whose handwriting filled the old notebook, and of the people whose names his mother could no longer place.
+
+There might be a connection between their lives and the unfamiliar history represented on the display.
+
+There might not.
+
+He closed the notebook.
+
+Tomorrow, he would ask again.
 
 ### Chapter 5 — The Ones Who Waited
 
