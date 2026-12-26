@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {chapterParagraphs,restoreReading,freshReading,sceneArt} from './reader-core.mjs';import {chapterOne,choose} from '../story-runtime/book01.mjs';
+test('extract only chapter one, including final line',()=>assert.deepEqual(chapterParagraphs('# Book\n### Chapter 1 — The Christmas Table\n\nFirst.\n\nLast.\n\n### Chapter 2 — Next\n\nSpoiler.'),['First.','Last.']));
+test('single chapter and missing chapter',()=>{assert.deepEqual(chapterParagraphs('### Chapter 1 — The Christmas Table\n\nOnly.'),['Only.']);assert.throws(()=>chapterParagraphs('Other'))});
+test('saved progress is replay validated',()=>{const s=choose(chapterOne,freshReading(),'help');assert.deepEqual(restoreReading(JSON.stringify(s)),s);assert.throws(()=>restoreReading(JSON.stringify({...s,choices:['invalid']})));assert.throws(()=>restoreReading('null'));});
+test('every scene has known art',()=>assert.deepEqual(Object.keys(sceneArt).sort(),Object.keys(chapterOne.nodes).sort()));
