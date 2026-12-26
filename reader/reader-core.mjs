@@ -1,6 +1,6 @@
 import {chapterOne,currentScene,newReading} from '../story-runtime/book01.mjs';
 export const storageKey='vln-book01-chapter01-v1';
-export const chapters=Object.freeze({1:{title:'The Christmas Table',date:'Seoul, Korea · 25 December 1926',art:'table'},2:{title:'The Forgotten Notebook',date:'Seoul and Daejeon, South Korea · December 2019',art:'inheritance'},3:{title:'The Year of Fear',date:'Daejeon, South Korea · March 2020 onward',art:'queue'}});
+export const chapters=Object.freeze({1:{title:'The Christmas Table',date:'Seoul, Korea · 25 December 1926',art:'table'},2:{title:'The Forgotten Notebook',date:'Seoul and Daejeon, South Korea · December 2019',art:'inheritance'},3:{title:'The Year of Fear',date:'Daejeon, South Korea · March 2020 onward',art:'queue'},4:{title:'A World Within a World',date:'Daejeon, South Korea · June 2020',art:'network'}});
 export function chapterParagraphs(markdown,number=1){
  if(typeof markdown!=='string'||markdown.length>1000000||!Object.hasOwn(chapters,number))throw new Error('Invalid manuscript or chapter');
  const lines=markdown.replace(/\r\n/g,'\n').split('\n');

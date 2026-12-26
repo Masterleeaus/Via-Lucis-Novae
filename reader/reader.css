@@ -2,3 +2,5 @@
 #book-nav{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}button[aria-current=page],button[aria-pressed=true]{background:#f5c676;color:#222}#chapter-title:focus{outline:3px solid #f5c676;outline-offset:4px}#chapter-text hr{border:0;border-top:1px solid #60584b;margin:2rem auto;width:30%}#notebook-controls{margin-bottom:16px}@media print{#book-nav,#chapter-two{display:none}}
 
 #lab-result{min-height:1.5em;color:#d6c4a4}@media print{#chapter-three{display:none}}
+
+#scale-explorer svg{width:100%;height:auto;display:block;background:#20323b;border-radius:8px}#scale-explorer input{width:100%;accent-color:#efc784}#scale-explorer output{display:block;font-weight:bold}#scale-explorer input:focus-visible{outline:3px solid #f5c676}#contact-result{min-height:1.5em}@media print{#chapter-four{display:none}}
