@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {chapterOne,validateChapter,newReading,currentScene,choose,undo,readingSummary} from './book01.mjs';
+test('all optional chapter-one paths reconnect to the manuscript ending',()=>{assert.equal(validateChapter(chapterOne),true);let endings=0;function walk(s){const n=currentScene(chapterOne,s);if(n.finished){assert.equal(n.id,'notebook');endings++;return;}for(const c of n.choices)walk(choose(chapterOne,s,c.id));}walk(newReading());assert.equal(endings,8)});
+test('choices are reversible without changing prior state',()=>{const initial=newReading(),next=choose(chapterOne,initial,'help');assert.deepEqual(initial.choices,[]);assert.equal(currentScene(chapterOne,next).id,'preparation');assert.deepEqual(undo(chapterOne,next),initial)});
+test('invalid or stale histories fail closed',()=>{assert.throws(()=>choose(chapterOne,newReading(),'missing'));assert.throws(()=>currentScene(chapterOne,{...newReading(),revision:2}));assert.throws(()=>currentScene(chapterOne,{...newReading(),choices:['guest']}))});
+test('unreachable or trapped nodes are rejected',()=>{assert.throws(()=>validateChapter({...chapterOne,nodes:{...chapterOne.nodes,orphan:{title:'X',text:'Y',choices:[{id:'x',label:'X',to:'orphan'}]}}}));assert.throws(()=>validateChapter({...chapterOne,nodes:{...chapterOne.nodes,arrival:{...chapterOne.nodes.arrival,choices:[{id:'loop',label:'Loop',to:'arrival'}]}}}))});
+test('summary excludes private data and contains no moral score',()=>{assert.deepEqual(readingSummary(chapterOne,newReading()),{chapterId:'b01-c01',revision:1,sceneId:'arrival',finished:false,choiceCount:0})});
