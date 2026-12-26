@@ -3,3 +3,6 @@ test('extract only chapter one, including final line',()=>assert.deepEqual(chapt
 test('single chapter and missing chapter',()=>{assert.deepEqual(chapterParagraphs('### Chapter 1 — The Christmas Table\n\nOnly.'),['Only.']);assert.throws(()=>chapterParagraphs('Other'))});
 test('saved progress is replay validated',()=>{const s=choose(chapterOne,freshReading(),'help');assert.deepEqual(restoreReading(JSON.stringify(s)),s);assert.throws(()=>restoreReading(JSON.stringify({...s,choices:['invalid']})));assert.throws(()=>restoreReading('null'));});
 test('every scene has known art',()=>assert.deepEqual(Object.keys(sceneArt).sort(),Object.keys(chapterOne.nodes).sort()));
+
+test('chapter two extraction excludes earlier and later scenes',()=>assert.deepEqual(chapterParagraphs('### Chapter 1 — The Christmas Table\n\nEarlier.\n\n### Chapter 2 — The Forgotten Notebook\n\nLater.\n\n### Chapter 3 — The Year of Fear\n\nSpoiler.',2),['Later.']));
+test('invalid chapter fails closed',()=>assert.throws(()=>chapterParagraphs('text',3)));
