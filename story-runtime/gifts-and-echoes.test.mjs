@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {receiveGift,availableCombinations,viewEcho,validateEcho} from './gifts-and-echoes.mjs';
+import {canonById} from './founder-canon.mjs';
+const gift={id:'understanding',origin:'knowledge',sceneId:'sample',description:'Understand a pattern',requires:[]};
+const echo={id:'unexpected-delay',sceneId:'sample',surface:'The departure was delayed.',cause:'assistance',visibility:'reader-only',revealMilestone:'later',allyId:'fictional-ally',voluntary:true,hiddenPerspective:'An ally helped preserve a connection.',limitation:'The intervention could have failed.'};
+test('authored gifts require prerequisites, not scores, and cannot be acquired twice',()=>{assert.deepEqual(receiveGift([],gift),['understanding']);assert.deepEqual(receiveGift(['understanding'],gift),['understanding']);assert.throws(()=>receiveGift([],{...gift,id:'next',requires:['understanding']}));assert.throws(()=>receiveGift([],{...gift,origin:'relationship'}));assert.throws(()=>receiveGift([],{...gift,origin:'given'}));assert.deepEqual(receiveGift([],{...gift,origin:'source'}),['understanding']);});
+test('gifts combine only through authored recipes',()=>{const recipes=[{id:'bridge',description:'Combine perspectives',requires:['understanding','connection']}];assert.equal(availableCombinations(['understanding'],recipes).length,0);assert.equal(availableCombinations(['connection','understanding'],recipes)[0].id,'bridge');});
+test('hidden protection is not exposed before the reveal or to an excluded viewpoint',()=>{assert.equal(viewEcho(echo).cause,undefined);assert.equal(viewEcho(echo,['later'],'protagonist').cause,undefined);assert.equal(viewEcho(echo,['later']).cause,'assistance');assert.equal(viewEcho({...echo,visibility:'unrevealed'},['later']).cause,undefined);assert.throws(()=>validateEcho({...echo,voluntary:false}));});
+test('ordinary and unresolved echoes remain distinct from assistance',()=>{for(const cause of ['ordinary','unresolved']){const e={id:'x',sceneId:'s',surface:'A coincidence',cause,visibility:'protagonist',revealMilestone:'later'};assert.equal(viewEcho(e,['later']).cause,cause);assert.equal(viewEcho(e,['later']).perspective,undefined);}});
+test('all new founder directives are protected',()=>{for(let i=30;i<=37;i++)assert.equal(canonById('C0'+i).classification,'CORE');});
