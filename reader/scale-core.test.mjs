@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {levels,scaleAt,logPosition,contactChoices} from './scale-core.mjs';
+test('ladder strictly decreases and ratios are correct',()=>{for(let i=1;i<levels.length;i++){assert.ok(levels[i].metres<levels[i-1].metres);assert.equal(scaleAt(i).relative,levels[0].metres/levels[i].metres)}});
+test('log ladder endpoints and ordering',()=>{assert.equal(logPosition(levels[0].metres),0);assert.equal(logPosition(levels.at(-1).metres),1);for(let i=1;i<levels.length;i++)assert.ok(logPosition(levels[i].metres)>logPosition(levels[i-1].metres))});
+test('invalid scales rejected and fictional network has no size',()=>{for(const n of [-1,5,NaN,1.5,'2'])assert.throws(()=>scaleAt(n));assert.throws(()=>logPosition(0));assert.equal(levels.some(x=>x.label.includes('Nari')),false);assert.equal(Object.keys(contactChoices).length,3)});
